@@ -1,0 +1,17 @@
+{
+  "name": "ejercicio2-typescript",
+  "version": "1.0.0",
+  "description": "Ejercicio 2 de la Evaluacion 1 - Programacion III: Enumeraciones con TypeScript",
+  "main": "dist/main.js",
+  "scripts": {
+    "compile": "tsc",
+    "start": "node dist/main.js",
+    "build": "tsc && node dist/main.js"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "typescript": "^5.0.0"
+  },
+  "author": "Yonaiker Peralta",
+  "license": "MIT"
+}
